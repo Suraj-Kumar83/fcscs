@@ -30,8 +30,8 @@ export default function Header() {
           {/* Social Welfare Logo */}
           <div className="flex shrink-0 items-center">
             <Image
-              src="/images/social-welfare-logo.jpg"
-              alt="Uttarakhand Social Welfare Department"
+              src="/images/hnbgu-logo.jpg"
+              alt="Hemvati Nandan Bahuguna Garhwal University Logo"
               width={100}
               height={100}
               priority
@@ -54,14 +54,15 @@ export default function Header() {
 
           {/* HNBGU Logo */}
           <div className="flex shrink-0 items-center">
-            <Image
-              src="/images/hnbgu-logo.jpg"
-              alt="Hemvati Nandan Bahuguna Garhwal University Logo"
+             <Image
+              src="/images/social-welfare-logo.jpg"
+              alt="Uttarakhand Social Welfare Department"
               width={100}
               height={100}
               priority
               className="h-[72px] w-[72px] object-contain sm:h-[88px] sm:w-[88px] lg:h-[105px] lg:w-[105px]"
             />
+            
           </div>
         </div>
       </div>
