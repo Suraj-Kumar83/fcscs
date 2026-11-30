@@ -8,12 +8,14 @@ import { Menu, X, ChevronDown } from "lucide-react";
 
 const navigation = [
   { name: "Home", href: "/" },
-  { name: "About Us", href: "/about" },
-  { name: "Our Scheme", href: "/scheme" },
-  { name: "Courses", href: "/courses" },
-  { name: "Faculty", href: "/faculty" },
-  { name: "Admission", href: "/admission" },
-  { name: "Contact", href: "/contact" },
+  { name: "About Us", href: "/#about" },
+  { name: "Our Leadership", href: "/#leadership" },
+  { name: "Vision & Mission", href: "/#vision-mission" },
+  { name: "FCSCS Classes", href: "/#classes" },
+  { name: "Selection Procedure", href: "/#selection" },
+  { name: "Eligibility", href: "/#eligibility" },
+  { name: "Our Faculty", href: "/#faculty" },
+  { name: "Contact Us", href: "/#contact" },
 ];
 
 export default function Header() {
